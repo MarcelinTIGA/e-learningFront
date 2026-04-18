@@ -1,0 +1,68 @@
+name: efg_learning
+description: "EFG Learning — Plateforme e-learning mobile"
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+
+  # ── HTTP & API ──────────────────────────────────────────────────────────────
+  dio: ^5.8.0+1                     # Client HTTP avec intercepteurs (JWT auto-refresh)
+  pretty_dio_logger: ^1.4.0         # Log des requêtes HTTP en développement
+
+  # ── Gestion d'état ─────────────────────────────────────────────────────────
+  flutter_riverpod: ^2.6.1          # State management réactif
+  riverpod_annotation: ^2.6.1       # Annotations pour code generation
+
+  # ── Navigation ─────────────────────────────────────────────────────────────
+  go_router: ^15.1.2                # Navigation déclarative avec deep links
+
+  # ── Stockage local ─────────────────────────────────────────────────────────
+  flutter_secure_storage: ^9.2.4    # Stockage sécurisé des tokens JWT
+  shared_preferences: ^2.5.3        # Préférences utilisateur (thème, langue...)
+
+  # ── UI & Design ────────────────────────────────────────────────────────────
+  google_fonts: ^6.2.1              # Polices Google (Poppins, Inter...)
+  cached_network_image: ^3.4.1      # Cache des images réseau (avatars, formations)
+  shimmer: ^3.0.0                   # Effet de chargement skeleton
+  flutter_svg: ^2.0.17              # Icônes SVG
+  percent_indicator: ^4.2.4         # Barres de progression circulaires et linéaires
+
+  # ── Médias ─────────────────────────────────────────────────────────────────
+  video_player: ^2.9.2              # Lecteur vidéo pour les leçons VIDEO
+  chewie: ^1.11.0                   # Contrôles UI pour video_player
+  flutter_pdfview: ^1.3.2           # Affichage PDF (certificats, leçons PDF)
+
+  # ── Utilitaires ────────────────────────────────────────────────────────────
+  intl: ^0.20.2                     # Formatage dates, nombres, devises (XAF)
+  url_launcher: ^6.3.1              # Ouvrir URLs externes
+  image_picker: ^1.1.2              # Sélectionner avatar depuis galerie/caméra
+  open_filex: ^4.6.0                # Ouvrir un fichier PDF après téléchargement
+  path_provider: ^2.1.5             # Trouver le bon dossier pour les téléchargements
+  equatable: ^2.0.7                 # Comparaison d'objets (models, states)
+  freezed_annotation: ^3.0.0        # Data classes immuables
+  json_annotation: ^4.9.0           # Sérialisation JSON
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  build_runner: ^2.4.14             # Code generation (riverpod, freezed, json)
+  riverpod_generator: ^2.6.5        # Génère les providers Riverpod
+  freezed: ^3.0.0                   # Génère les data classes
+  json_serializable: ^6.9.4         # Génère le code JSON fromJson/toJson
+  custom_lint: ^0.7.5
+  riverpod_lint: ^2.6.5
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/
+    - assets/icons/
+    - assets/animations/
